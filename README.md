@@ -609,3 +609,14 @@ This changes only the script construction in the Windows popup branch. The compl
              sender->ExecuteScript(wjs.c_str(), nullptr);
          } else {
 ```
+
+
+---
+
+## Fix status and upstream references (2026-12-31)
+
+- **Status:** Related architectural change merged to upstream `main`; no confirmed targeted remediation or fixed stable release yet.
+- [Ollama PR #20729](https://github.com/ollama/ollama/pull/20729) — opened 2026-12-21, merged 2026-12-30. The desktop redesign removed the relevant WebView implementation. The PR predates the report; this does not establish that it was a response to the disclosure.
+- [Merge commit](https://github.com/ollama/ollama/commit/213dce9551b99ccf679f8b31fb5c095c3a46ae50).
+- [Latest stable release v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — published 2026-12-24; does not contain the redesign ([commit comparison](https://github.com/ollama/ollama/compare/213dce9551b99ccf679f8b31fb5c095c3a46ae50...v0.40.26)).
+- Advisory remains private and in triage; no CVE or maintainer confirmation.
