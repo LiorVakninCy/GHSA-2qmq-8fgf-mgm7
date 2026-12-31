@@ -11,13 +11,7 @@ Contains the Markdown report, PoC script, Windows fixture, mitigation patch, C++
 | Inspected release | **v0.40.25**; source fetched from this release tag |
 | Component | Windows desktop UI, native WebView2 new-window handler |
 | Weakness | CWE-94: code injection; CWE-79: script execution in an application web origin |
-| Attacker-controlled input | An HTTP(S) URL ultimately displayed as a clickable citation |
-| Required interaction | The user clicks the citation in the Windows desktop application |
-| Entry point | `page_stack[cursor]` → citation `href` with `target="_blank"` |
-| Execution sink | `webview2_com_handler::Invoke(ICoreWebView2*, ICoreWebView2NewWindowRequestedEventArgs*)` → `ExecuteScript` |
-| Verification | Released source inspected; offline sink model executed; extracted C++ mitigation compiled and its generated JavaScript tested |
-| Still unverified | End-to-end Windows delivery, exact WebView2 callback URI serialization, runtime access to protected application data |
-| Release history | First affected version and a vendor-fixed release have not been established |
+
 
 ## 1. What happens
 
