@@ -1,4 +1,3 @@
-# Windows desktop: crafted citation URL executes script in authenticated WebView
 
 # Ollama Windows desktop: citation URL injection into the authenticated WebView
 
